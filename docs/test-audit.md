@@ -1,5 +1,9 @@
 # Test audit
 
+## 2026-11-26: 14-day check after the rename, no behavior change
+
+Since 2026-11-10: the Almanac to Sundial rename (a467fd4, 46fd4b5) and other plugins' new names in tests and docs (81b2065). Names, folder and permission strings changed; no schedule, quiet-rule or config behavior did, and the existing tests were renamed with it and still cover every promise below. Gaps added: none. Gaps skipped: none new.
+
 ## 2026-11-10, for 0.1.0
 
 | Promise | Proved by |
