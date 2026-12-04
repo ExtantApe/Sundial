@@ -14,6 +14,16 @@ Runs server commands on a calendar for Paper: "on the 1st of every month, run th
 - **Checks once a minute.** A date comparison, plus a look at one box only when something is due. Nothing runs every tick.
 - **Clear about bad config.** An unknown placeholder, a bad box, a bad time or an unknown setting leaves that schedule out, with one console line saying how to fix it. The other schedules still run.
 
+## Works with
+
+**Requires**
+
+Requires nothing else.
+
+**Required by**
+
+Nothing requires it.
+
 ## Install
 
 Paper 26.1 or later, Java 25. Put the jar in `plugins/`, start the server once, then edit `plugins/Sundial/config.yml`:
