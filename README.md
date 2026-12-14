@@ -60,4 +60,4 @@ All need `sundial.admin`, which operators have by default.
 
 ## License
 
-MIT. See `LICENSE`.
+GPL 3.0 only (GPL-3.0-only). Copyright (C) 2026 EXTANT APE. See [LICENSE](LICENSE) and [NOTICE](NOTICE). Releases before this change were MIT and stay MIT.
